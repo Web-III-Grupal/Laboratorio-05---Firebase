@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "540549408832",
+    "project_id": "fir-north",
+    "storage_bucket": "fir-north.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540549408832:android:cd5b182668f7af338b17a5",
+        "android_client_info": {
+          "package_name": "com.demoyork.a14_firebaseaccess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjJD8fYYEai2ViBU8qrGdqfvAVT5leIO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540549408832:android:22b5d8c0966af6ae8b17a5",
+        "android_client_info": {
+          "package_name": "com.johel.a14_firebaseaccess"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjJD8fYYEai2ViBU8qrGdqfvAVT5leIO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
